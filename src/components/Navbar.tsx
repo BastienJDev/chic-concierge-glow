@@ -1,13 +1,14 @@
 import { useState } from "react";
-import logo from "@/assets/logo-pgh-icon.png";
+import { Link } from "react-router-dom";
+import logo from "@/assets/logo-pgh-gold.png";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
-  { label: "Accueil", href: "#accueil" },
-  { label: "Services", href: "#services" },
-  { label: "Villas", href: "#villas" },
-  { label: "À propos", href: "#apropos" },
-  { label: "Contact", href: "#contact" },
+  { label: "Accueil", href: "/" },
+  { label: "Services", href: "/services" },
+  { label: "Villas", href: "/#villas" },
+  { label: "À propos", href: "/a-propos" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const Navbar = () => {
@@ -16,20 +17,20 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
       <div className="container mx-auto flex items-center justify-between py-4 px-6">
-        <a href="#accueil" className="flex items-center gap-3">
+        <Link to="/" className="flex items-center gap-3">
           <img src={logo} alt="Premium Guest House" className="h-12 w-auto" />
-        </a>
+        </Link>
 
         {/* Desktop */}
         <ul className="hidden md:flex items-center gap-10">
           {navItems.map((item) => (
             <li key={item.href}>
-              <a
-                href={item.href}
+              <Link
+                to={item.href}
                 className="text-xs font-body font-light tracking-luxury uppercase text-foreground/70 hover:text-primary transition-colors duration-300"
               >
                 {item.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
@@ -50,13 +51,13 @@ const Navbar = () => {
           <ul className="flex flex-col items-center gap-6 py-8">
             {navItems.map((item) => (
               <li key={item.href}>
-                <a
-                  href={item.href}
+                <Link
+                  to={item.href}
                   className="text-sm font-body font-light tracking-luxury uppercase text-foreground/70 hover:text-primary transition-colors"
                   onClick={() => setOpen(false)}
                 >
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
