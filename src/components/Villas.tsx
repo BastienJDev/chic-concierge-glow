@@ -1,7 +1,7 @@
 import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { villas } from "@/data/villas";
-import { Search, Users, Euro } from "lucide-react";
+import { Search, Users, Euro, BedDouble, Bath } from "lucide-react";
 
 const Villas = () => {
   const [search, setSearch] = useState("");
