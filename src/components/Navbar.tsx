@@ -34,7 +34,7 @@ const Navbar = () => {
             <li key={item.href}>
               <Link
                 to={item.href}
-                className="text-xs font-body font-light tracking-luxury uppercase text-foreground/70 hover:text-primary transition-colors duration-300"
+                className={`text-xs font-body font-light tracking-luxury uppercase transition-colors duration-300 ${isActive(item.href) ? "text-primary" : "text-foreground/70 hover:text-primary"}`}
               >
                 {item.label}
               </Link>
