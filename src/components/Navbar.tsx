@@ -60,7 +60,7 @@ const Navbar = () => {
               <li key={item.href}>
                 <Link
                   to={item.href}
-                  className="text-sm font-body font-light tracking-luxury uppercase text-foreground/70 hover:text-primary transition-colors"
+                  className={`text-sm font-body font-light tracking-luxury uppercase transition-colors ${isActive(item.href) ? "text-primary" : "text-foreground/70 hover:text-primary"}`}
                   onClick={() => setOpen(false)}
                 >
                   {item.label}
