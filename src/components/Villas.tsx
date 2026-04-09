@@ -102,9 +102,9 @@ const Villas = () => {
                 {villa.description}
               </p>
               <div className="flex gap-4 text-xs font-body font-light text-muted-foreground/70">
-                <span className="flex items-center gap-1"><Users size={12} />{villa.guests} pers.</span>
-                <span className="flex items-center gap-1"><BedDouble size={12} />{villa.bedrooms} ch.</span>
-                <span className="flex items-center gap-1"><Bath size={12} />{villa.bathrooms} sdb.</span>
+                <span className="flex items-center gap-1"><Users size={12} className="text-primary" />{villa.guests} pers.</span>
+                <span className="flex items-center gap-1"><BedDouble size={12} className="text-primary" />{villa.bedrooms} ch.</span>
+                <span className="flex items-center gap-1"><Bath size={12} className="text-primary" />{villa.bathrooms} sdb.</span>
               </div>
             </Link>
           ))}
