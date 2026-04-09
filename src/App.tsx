@@ -8,6 +8,8 @@ import VillaDetail from "./pages/VillaDetail.tsx";
 import ServicesPage from "./pages/ServicesPage.tsx";
 import AboutPage from "./pages/AboutPage.tsx";
 import ContactPage from "./pages/ContactPage.tsx";
+import CGVPage from "./pages/CGVPage.tsx";
+import CGUPage from "./pages/CGUPage.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -23,6 +25,8 @@ const App = () => (
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/a-propos" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/cgv" element={<CGVPage />} />
+          <Route path="/cgu" element={<CGUPage />} />
           <Route path="/villas/:id" element={<VillaDetail />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
