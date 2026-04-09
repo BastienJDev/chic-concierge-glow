@@ -1,5 +1,5 @@
 import { useState } from "react";
-import logo from "@/assets/logo-pgh-gold.png";
+import logo from "@/assets/logo-pgh-icon.png";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
