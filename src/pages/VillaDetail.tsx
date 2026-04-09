@@ -3,6 +3,7 @@ import { useParams, Link } from "react-router-dom";
 import { villas } from "@/data/villas";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import BookingForm from "@/components/BookingForm";
 import { ArrowLeft, Users, BedDouble, Bath, Check, Minus, Plus } from "lucide-react";
 
 const VillaDetail = () => {
@@ -207,12 +208,16 @@ const VillaDetail = () => {
                 </div>
               </div>
 
-              <a
-                href="#contact"
-                className="block text-center mt-8 bg-gold-gradient text-primary-foreground text-xs tracking-luxury uppercase px-8 py-4 font-body font-normal hover:opacity-90 transition-opacity"
-              >
-                Demander un devis
-              </a>
+              <div className="mt-8 border-t border-border/50 pt-6">
+                <BookingForm
+                  villaName={villa.name}
+                  nights={nights}
+                  total={pricing.total}
+                  supplements={villa.supplements
+                    .filter((s) => selectedSupplements.includes(s.id))
+                    .map((s) => s.label)}
+                />
+              </div>
             </div>
           </div>
         </div>
