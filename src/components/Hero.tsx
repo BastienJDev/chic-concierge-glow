@@ -1,5 +1,5 @@
 import heroBg from "@/assets/hero-bg.jpg";
-import logo from "@/assets/logo-pgh-icon.png";
+import logo from "@/assets/logo-pgh-transparent.png";
 
 const Hero = () => {
   return (

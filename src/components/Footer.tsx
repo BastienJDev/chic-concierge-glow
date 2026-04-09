@@ -1,4 +1,4 @@
-import logo from "@/assets/logo-pgh-gold.png";
+import logo from "@/assets/logo-pgh-transparent.png";
 
 const Footer = () => {
   return (
