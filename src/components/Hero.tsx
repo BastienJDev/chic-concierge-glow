@@ -40,7 +40,7 @@ const Hero = () => {
         </p>
         <a
           href="#services"
-          className="inline-block border border-primary/50 text-primary text-xs tracking-luxury uppercase px-10 py-4 font-body font-light hover:bg-primary/10 transition-all duration-500 opacity-0 animate-fade-in"
+          className="inline-block border border-primary text-primary text-xs tracking-luxury uppercase px-10 py-4 font-body font-normal hover:bg-primary/10 transition-all duration-500 opacity-0 animate-fade-in"
           style={{ animationDelay: "1s" }}
         >
           Découvrir nos services
