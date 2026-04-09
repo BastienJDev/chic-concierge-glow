@@ -3,11 +3,11 @@ import logo from "@/assets/logo-pgh-icon.png";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
-  { label: "Accueil", href: "#accueil" },
-  { label: "Services", href: "#services" },
-  { label: "Villas", href: "#villas" },
-  { label: "À propos", href: "#apropos" },
-  { label: "Contact", href: "#contact" },
+  { label: "Accueil", href: "/" },
+  { label: "Services", href: "/services" },
+  { label: "Villas", href: "/#villas" },
+  { label: "À propos", href: "/a-propos" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const Navbar = () => {
