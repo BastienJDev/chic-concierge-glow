@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import logo from "@/assets/logo-pgh-transparent.png";
 import { Menu, X } from "lucide-react";
 
@@ -13,6 +13,13 @@ const navItems = [
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
+  const location = useLocation();
+
+  const isActive = (href: string) => {
+    if (href === "/") return location.pathname === "/";
+    if (href.startsWith("/#")) return location.pathname === "/" && location.hash === href.slice(1);
+    return location.pathname === href;
+  };
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
