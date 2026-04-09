@@ -1,0 +1,16 @@
+import logo from "@/assets/logo-pgh-gold.png";
+
+const Footer = () => {
+  return (
+    <footer className="py-12 bg-background border-t border-border/30">
+      <div className="container mx-auto px-6 flex flex-col items-center gap-6">
+        <img src={logo} alt="Premium Guest House" className="h-16 opacity-60" />
+        <p className="font-body text-xs font-light tracking-luxury uppercase text-muted-foreground">
+          © {new Date().getFullYear()} Premium Guest House — Conciergerie
+        </p>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
