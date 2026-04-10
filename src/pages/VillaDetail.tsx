@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BookingForm from "@/components/BookingForm";
 import { ArrowLeft, Users, BedDouble, Bath, Check, Minus, Plus } from "lucide-react";
+import FrenchSeparator from "@/components/FrenchSeparator";
 
 const VillaDetail = () => {
   const { id } = useParams();
@@ -94,7 +95,7 @@ const VillaDetail = () => {
               ))}
             </div>
 
-            <div className="w-12 h-px bg-gold-gradient" />
+            <FrenchSeparator />
 
             {/* Description */}
             <div>

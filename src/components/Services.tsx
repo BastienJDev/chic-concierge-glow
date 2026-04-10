@@ -1,6 +1,7 @@
 import serviceAccueil from "@/assets/service-accueil.jpg";
 import serviceConciergerie from "@/assets/service-conciergerie.jpg";
 import serviceGestion from "@/assets/service-gestion.jpg";
+import FrenchSeparator from "@/components/FrenchSeparator";
 
 const services = [
   {
@@ -53,7 +54,7 @@ const Services = () => {
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
-              <div className="w-8 h-px bg-gold-gradient mb-4" />
+              <FrenchSeparator className="mb-4" />
               <h3 className="font-heading text-2xl font-light text-foreground mb-3">
                 {service.title}
               </h3>

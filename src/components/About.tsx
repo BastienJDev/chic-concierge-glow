@@ -1,3 +1,5 @@
+import FrenchSeparator from "@/components/FrenchSeparator";
+
 const About = () => {
   return (
     <section id="apropos" className="py-24 md:py-32 bg-background">
@@ -23,7 +25,7 @@ const About = () => {
               chaque aspect de votre location saisonnière avec le souci du détail qui fait
               toute la différence.
             </p>
-            <div className="w-12 h-px bg-gold-gradient" />
+            <FrenchSeparator />
           </div>
 
           <div className="grid grid-cols-2 gap-8">
