@@ -37,7 +37,7 @@ const services = [
     ],
   },
   {
-    title: "Gestion Locative",
+    title: "Gestion Locative Courte Durée",
     subtitle: "Optimisez vos revenus en toute sérénité",
     description:
       "Confiez-nous la gestion complète de votre bien. De l'annonce à la facturation, nous prenons en charge chaque aspect de votre location saisonnière pour maximiser vos revenus.",
