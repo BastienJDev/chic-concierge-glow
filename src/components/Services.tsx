@@ -16,7 +16,7 @@ const services = [
     image: serviceAccueil,
   },
   {
-    title: "Gestion Locative",
+    title: "Gestion Locative Courte Durée",
     description:
       "Optimisation de vos revenus locatifs, gestion des réservations, coordination des prestataires. Votre bien entre des mains expertes.",
     image: serviceGestion,
