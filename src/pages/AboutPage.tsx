@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import FrenchSeparator from "@/components/FrenchSeparator";
 import { Heart, Shield, Star, Users } from "lucide-react";
 
 const values = [
@@ -64,7 +65,7 @@ const AboutPage = () => {
         <div className="container mx-auto px-6 max-w-4xl">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
-              <div className="w-10 h-px bg-gold-gradient mb-6" />
+              <FrenchSeparator className="mb-6" />
               <h2 className="font-heading text-3xl md:text-4xl font-light text-foreground mb-6">
                 Notre <span className="italic text-gold-gradient">histoire</span>
               </h2>
@@ -143,7 +144,7 @@ const AboutPage = () => {
       {/* Engagement */}
       <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-6 text-center max-w-2xl">
-          <div className="w-10 h-px bg-gold-gradient mx-auto mb-8" />
+          <FrenchSeparator className="mx-auto mb-8" />
           <h2 className="font-heading text-3xl md:text-4xl font-light text-foreground mb-6">
             Notre <span className="italic text-gold-gradient">engagement</span>
           </h2>

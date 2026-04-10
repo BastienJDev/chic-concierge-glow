@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import FrenchSeparator from "@/components/FrenchSeparator";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
@@ -96,7 +97,7 @@ const ContactPage = () => {
           {/* Formulaire */}
           <div className="max-w-2xl mx-auto">
             <div className="text-center mb-12">
-              <div className="w-10 h-px bg-gold-gradient mx-auto mb-6" />
+              <FrenchSeparator className="mx-auto mb-6" />
               <h2 className="font-heading text-3xl md:text-4xl font-light text-foreground mb-4">
                 Envoyez-nous un{" "}
                 <span className="italic text-gold-gradient">message</span>

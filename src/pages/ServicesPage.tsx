@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import FrenchSeparator from "@/components/FrenchSeparator";
 import serviceAccueil from "@/assets/service-accueil.jpg";
 import serviceConciergerie from "@/assets/service-conciergerie.jpg";
 import serviceGestion from "@/assets/service-gestion.jpg";
@@ -97,7 +98,7 @@ const ServicesPage = () => {
               </div>
 
               <div style={{ direction: "ltr" }}>
-                <div className="w-10 h-px bg-gold-gradient mb-6" />
+                <FrenchSeparator className="mb-6" />
                 <p className="text-xs font-body font-light tracking-ultra uppercase text-primary mb-3">
                   {service.subtitle}
                 </p>
