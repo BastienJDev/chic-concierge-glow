@@ -34,7 +34,7 @@ const VillaDetail = () => {
         <div className="text-center">
           <h1 className="font-heading text-3xl text-foreground mb-4">Villa introuvable</h1>
           <Link to="/#villas" className="text-primary text-sm font-body hover:underline">
-            ← Retour aux villas
+            ← Retour aux hébergements
           </Link>
         </div>
       </div>
@@ -61,7 +61,7 @@ const VillaDetail = () => {
               to="/#villas"
               className="inline-flex items-center gap-2 text-xs font-body tracking-luxury uppercase text-foreground/70 hover:text-primary transition-colors mb-4"
             >
-              <ArrowLeft size={14} /> Retour aux villas
+              <ArrowLeft size={14} /> Retour aux hébergements
             </Link>
             <h1 className="font-heading text-4xl md:text-6xl font-light text-foreground">
               {villa.name}
