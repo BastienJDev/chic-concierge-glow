@@ -26,7 +26,7 @@ const Navbar = () => {
       <div className="container mx-auto flex items-center justify-between py-4 px-6">
         <Link to="/" className="flex items-center gap-3">
           <img src={logo} alt="Premium Guest House" className="h-12 w-auto" />
-          <span className="font-heading text-sm md:text-base font-light tracking-luxury uppercase text-foreground">
+          <span className="font-heading text-sm md:text-base font-light tracking-luxury uppercase bg-gradient-to-b from-primary via-[hsl(38,70%,60%)] to-primary bg-clip-text text-transparent">
             Premium Guest House
           </span>
         </Link>
