@@ -23,7 +23,7 @@ const Villas = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <p className="text-xs font-body font-light tracking-ultra uppercase text-primary mb-4">
-            Nos villas
+            Nos hébergements
           </p>
           <h2 className="font-heading text-3xl md:text-5xl font-light text-foreground">
             Des propriétés <span className="italic text-gold-gradient">d'exception</span>
