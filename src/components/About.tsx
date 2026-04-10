@@ -30,7 +30,7 @@ const About = () => {
 
           <div className="grid grid-cols-2 gap-8">
             {[
-              { number: "150+", label: "Biens gérés" },
+              { number: "50+", label: "Biens gérés" },
               { number: "98%", label: "Satisfaction" },
               { number: "24/7", label: "Disponibilité" },
               { number: "5★", label: "Note moyenne" },
