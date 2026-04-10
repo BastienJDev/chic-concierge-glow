@@ -24,7 +24,11 @@ const Hero = () => {
           alt="Premium Guest House"
           className="h-32 md:h-44 mx-auto mb-10 animate-fade-in-slow"
         />
-        <div className="w-16 h-px bg-gold-gradient mx-auto mb-8 opacity-0 animate-fade-in" style={{ animationDelay: "0.3s" }} />
+        <div className="flex items-center justify-center gap-0 mx-auto mb-8 opacity-0 animate-fade-in" style={{ animationDelay: "0.3s" }}>
+          <div className="w-5 h-px bg-[hsl(220,80%,45%)]" />
+          <div className="w-6 h-px bg-white" />
+          <div className="w-5 h-px bg-[hsl(0,70%,45%)]" />
+        </div>
         <h1
           className="font-heading text-4xl md:text-6xl font-light text-foreground mb-6 opacity-0 animate-fade-in"
           style={{ animationDelay: "0.5s" }}
